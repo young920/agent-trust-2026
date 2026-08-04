@@ -1,0 +1,152 @@
+{
+  "segments": [
+    {
+      "id": "s00",
+      "eyebrow": "AGENT TRUST 2026",
+      "subtitle": "2026，Agent 从能回答，走向能负责。",
+      "subtitleHighlight": "能负责",
+      "headline": "从能回答",
+      "headlineHighlight": "能回答",
+      "subhead": "走向<span style='color:#C53F3F'>能负责</span>",
+      "tagline": "可信完成，是这件事",
+      "bigStat": "2026"
+    },
+    {
+      "id": "s01",
+      "eyebrow": "THE GAP",
+      "subtitle": "2024 共识：模型能回答，但没法负责。2025 变了。",
+      "subtitleHighlight": "没法负责",
+      "leftTitle": "2024 的共识",
+      "rightStat": "能力 ↑↑",
+      "rightStatSub": "可信 —",
+      "callout": "先问结果\n负不负责",
+      "calloutSub": "不再只问回答对不对"
+    },
+    {
+      "id": "s02",
+      "eyebrow": "THE ANSWER",
+      "subtitle": "Harness — Prompt 是话筒，Harness 是整套会议。",
+      "subtitleHighlight": "Harness",
+      "bars": [
+        { "label": "Prompt", "desc": "话筒 — 一句话", "color": "#E8A598", "w": 200, "key": "Prompt" },
+        { "label": "Harness", "desc": "整套会议环境", "color": "#C53F3F", "w": 1100, "key": "Harness" },
+        { "label": "Memory", "desc": "5 层记忆", "color": "#6b6b6b", "w": 720, "key": "Memory" },
+        { "label": "Tools", "desc": "可用工具", "color": "#1a1a1a", "w": 480, "key": "Tools" },
+        { "label": "Result", "desc": "3 个最终状态", "color": "#C53F3F", "w": 620, "key": "Result" }
+      ],
+      "footer": "Anthropic 砍掉 Opus 5 80% 硬规则 — Harness 让模型自己判断"
+    },
+    {
+      "id": "s03",
+      "eyebrow": "TWO ENGINES",
+      "subtitle": "Vercel 从 Web 往下长手脚，Cloudflare 从边缘往上长脑子。",
+      "subtitleHighlight": "算力迁移",
+      "leftCard": { "name": "Vercel", "from": "FROM WEB", "items": "AI SDK · v0 · agent-browser" },
+      "rightCard": { "name": "Cloudflare", "from": "FROM EDGE", "items": "Durable Objects · Workers AI · Browser Workers" },
+      "footer": "目标 → 90% 延迟压到 300ms 以内"
+    },
+    {
+      "id": "s04",
+      "eyebrow": "ACQUISITIONS",
+      "subtitle": "编程只是楔子，模型公司要吞掉一切数字工作。",
+      "subtitleHighlight": "吞掉一切",
+      "acquisitions": [
+        { "from": "Anthropic", "target": "Bun", "what": "JS 运行时" },
+        { "from": "OpenAI", "target": "Astral", "what": "Python 工具链" },
+        { "from": "Cloudflare", "target": "VoidZero", "what": "前端构建" },
+        { "from": "Atlassian", "target": "Dia", "what": "浏览器" },
+        { "from": "OpenAI", "target": "Windsurf", "what": "IDE" },
+        { "from": "Google", "target": "Wiz", "what": "安全" }
+      ],
+      "footer": "六笔 · 六个赛道 · 一个方向：模型公司 → 生产力公司"
+    },
+    {
+      "id": "s05",
+      "eyebrow": "THE BUS",
+      "subtitle": "CLI 才是真正的调度中心 — TUI / GUI / IDE / Browser 都是它的壳。",
+      "subtitleHighlight": "真正的调度中心",
+      "centerLabel": "CLI",
+      "centerSub": "THE BUS",
+      "surfaces": ["TUI", "GUI", "IDE", "Browser"],
+      "surfaceDescs": ["键盘版", "视觉化壳", "编辑器特化", "浏览器壳"]
+    },
+    {
+      "id": "s06",
+      "eyebrow": "RISK LADDER",
+      "subtitle": "风险按调用层级往下排 — 越往下，越靠猜，错越大。",
+      "subtitleHighlight": "越靠猜",
+      "layers": [
+        { "name": "结构化 API", "risk": "低", "barW": 100, "color": "#2E7D32" },
+        { "name": "MCP", "risk": "低中", "barW": 80, "color": "#558B2F" },
+        { "name": "WebMCP", "risk": "中", "barW": 60, "color": "#F9A825" },
+        { "name": "Accessibility DOM", "risk": "中高", "barW": 40, "color": "#EF6C00" },
+        { "name": "截图 + 视觉识别", "risk": "高", "barW": 22, "color": "#C53F3F" },
+        { "name": "OS computer use", "risk": "极高", "barW": 8, "color": "#1a1a1a" }
+      ]
+    },
+    {
+      "id": "s07",
+      "eyebrow": "ENVIRONMENT",
+      "subtitle": "环境决定能力上限 — 1% 差异会被长任务放大成常态。",
+      "subtitleHighlight": "环境决定能力上限",
+      "envs": [
+        { "name": "Electron", "freedom": 100, "safety": 30, "desc": "本地 FS · 剪贴板 · 通知" },
+        { "name": "Tauri", "freedom": 65, "safety": 65, "desc": "Webview + Rust — 轻快" },
+        { "name": "Sandbox", "freedom": 30, "safety": 100, "desc": "浏览器 + WASM — 受限" }
+      ]
+    },
+    {
+      "id": "s08",
+      "eyebrow": "LANGUAGE",
+      "subtitle": "语言的选择不是品味，是责任分布 — 上层错可回滚，底层错是事故。",
+      "subtitleHighlight": "责任分布",
+      "langs": [
+        { "name": "TypeScript", "layer": "产品逻辑", "barW": 90, "color": "#3178C6", "risk": "可回滚" },
+        { "name": "Python", "layer": "AI 应用", "barW": 75, "color": "#FFD43B", "risk": "可回滚" },
+        { "name": "Rust", "layer": "基础设施", "barW": 55, "color": "#C53F3F", "risk": "必须稳" },
+        { "name": "Zig · C++", "layer": "系统内存", "barW": 30, "color": "#1a1a1a", "risk": "错了灾难" }
+      ]
+    },
+    {
+      "id": "s09",
+      "eyebrow": "SKILL",
+      "subtitle": "Skill 不是 prompt — 是五件事：步骤 / 规则 / 工具 / 自检 / 恢复。",
+      "subtitleHighlight": "五件事",
+      "parts": [
+        { "num": "01", "name": "操作步骤", "icon": "→" },
+        { "num": "02", "name": "操作规则", "icon": "!" },
+        { "num": "03", "name": "可用工具", "icon": "◇" },
+        { "num": "04", "name": "自检员", "icon": "✓" },
+        { "num": "05", "name": "失败恢复", "icon": "↺" }
+      ]
+    },
+    {
+      "id": "s10",
+      "eyebrow": "STANDARDS",
+      "subtitle": "下一个战场是标准化 — 谁定义协议，谁定义生态。",
+      "subtitleHighlight": "标准之战",
+      "leftItems": ["Agent 可读表面", "持久化身份", "人机接管", "注意力协议", "流式计算"],
+      "leftLabel": "模型要读的世界",
+      "rightItems": ["可编程语义 MCP", "WebMCP", "环境快照", "动作凭证", "模型权重摘要"],
+      "rightLabel": "需要协议的工具"
+    },
+    {
+      "id": "s11",
+      "eyebrow": "ENGINEER",
+      "subtitle": "工程师的位置变了 — 从写代码的人，变成为结果负责的人。",
+      "subtitleHighlight": "为结果负责",
+      "principles": [
+        { "num": "01", "name": "不可重试的副作用", "desc": "谁能跑，谁不能跑" },
+        { "num": "02", "name": "审批锁定流程", "desc": "高风险 — 人在回路" },
+        { "num": "03", "name": "崩溃后的兜底", "desc": "补偿 · 回滚 · 解释" }
+      ]
+    },
+    {
+      "id": "s12",
+      "eyebrow": "FINAL",
+      "subtitle": "能闭环，才可托付 — 这才是零信任的真正起点。",
+      "subtitleHighlight": "能闭环",
+      "failures": ["错位目标", "循环死锁", "幻觉工具调用", "跨会话状态污染", "隐式副作用", "误删文件", "不可恢复操作", "超长上下文漂移", "对抗输入", "过时知识", "奖励黑客", "合规盲区"]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "segments": [
+    {
+      "id": "s00",
+      "start": 0,
+      "duration": 9.73,
+      "narration_duration": 8.23
+    },
+    {
+      "id": "s01",
+      "start": 9.73,
+      "duration": 15.52,
+      "narration_duration": 14.02
+    },
+    {
+      "id": "s02",
+      "start": 25.25,
+      "duration": 31.0,
+      "narration_duration": 29.5
+    },
+    {
+      "id": "s03",
+      "start": 56.25,
+      "duration": 29.39,
+      "narration_duration": 27.89
+    },
+    {
+      "id": "s04",
+      "start": 85.64,
+      "duration": 32.58,
+      "narration_duration": 31.08
+    },
+    {
+      "id": "s05",
+      "start": 118.22,
+      "duration": 28.07,
+      "narration_duration": 26.57
+    },
+    {
+      "id": "s06",
+      "start": 146.29,
+      "duration": 35.48,
+      "narration_duration": 33.98
+    },
+    {
+      "id": "s07",
+      "start": 181.77,
+      "duration": 36.95,
+      "narration_duration": 35.45
+    },
+    {
+      "id": "s08",
+      "start": 218.72,
+      "duration": 31.57,
+      "narration_duration": 30.07
+    },
+    {
+      "id": "s09",
+      "start": 250.29,
+      "duration": 33.42,
+      "narration_duration": 31.92
+    },
+    {
+      "id": "s10",
+      "start": 283.71,
+      "duration": 32.6,
+      "narration_duration": 31.1
+    },
+    {
+      "id": "s11",
+      "start": 316.31,
+      "duration": 31.04,
+      "narration_duration": 29.54
+    },
+    {
+      "id": "s12",
+      "start": 347.35,
+      "duration": 37.28,
+      "narration_duration": 35.78
+    }
+  ],
+  "total_duration": 384.63
+}

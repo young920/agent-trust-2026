@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+
+# 渲染输出
+out/
+*.mp4
+*.m4a
+
+# 音频文件（每个项目自己的配音，不进 repo）
+public/audio/*.mp3
+
+# 临时文件
+.env
+*.log
+.DS_Store
+/tmp/
+
+# 渲染缓存
+.cache/
+.remotion-cache/

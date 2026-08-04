@@ -1,0 +1,97 @@
+{
+  "title": "Agent 可信完成 · 2026",
+  "version": "v8.1",
+  "segments": [
+    {
+      "id": "s00",
+      "name": "封面 · 可信完成",
+      "duration_hint": 7.0,
+      "text": "2026 年，Agent 要从能回答，走向能负责。可信完成，是这件事。",
+      "measured_duration": 8.23
+    },
+    {
+      "id": "s01",
+      "name": "问题 · 谁负责",
+      "duration_hint": 17.0,
+      "text": "2024 年的共识：模型能回答，但没法负责。意图到结果之间那段空白，没人填。2025 年变了——要问结果负不负责，不只是回答对不对。",
+      "measured_duration": 14.02
+    },
+    {
+      "id": "s02",
+      "name": "方案 · Harness 管全程",
+      "duration_hint": 27.0,
+      "text": "谁来填？答案是 Harness。可以把它理解成「会议的调度员」——Prompt 只是话筒，Harness 是怎么开、用什么资料、错了怎么补救的整套环境。Anthropic 做 Opus 5 砍掉 80% 硬规则，因为 Harness 让模型结合上下文自己判断。五个层级、五种记忆、三个最终状态，由 Harness 串起来——闭环才能让结果可信。",
+      "measured_duration": 29.5
+    },
+    {
+      "id": "s03",
+      "name": "趋势 · 两台引擎汇合",
+      "duration_hint": 24.0,
+      "text": "那 Harness 这层谁在做？两台引擎在汇合。Vercel 从 Web 往下长出手脚——AI SDK、v0、agent-browser。Cloudflare 从边缘节点往上长出脑子——Durable Objects、Browser Workers、Workers AI。两边都伸到对方地盘。这不是堆功能，是算力迁移——目标把 90% 延迟干到 300 毫秒内。",
+      "measured_duration": 27.89
+    },
+    {
+      "id": "s04",
+      "name": "深度 · 编程只是楔子",
+      "duration_hint": 23.0,
+      "text": "模型公司在抢什么？编程工具只是楔子——它们要吞掉所有数字工作。看六笔收购：Anthropic 收 Bun 吃 JS 运行时，OpenAI 收 Astral 吃 Python 工具链，Cloudflare 收 VoidZero 吃前端构建，Atlassian 收 Dia 吃浏览器，OpenAI 收 Windsurf 吃 IDE，Google 收 Wiz 吃安全。六笔六个赛道，全指向一个方向：模型公司想成为生产力公司。",
+      "measured_duration": 31.08
+    },
+    {
+      "id": "s05",
+      "name": "重构 · CLI 是行动总线",
+      "duration_hint": 19.0,
+      "text": "所有这些表面，背后哪条线在串？CLI——命令行——才是真正的行动总线。TUI 是它的键盘版，GUI 是视觉化壳，IDE 是编辑器里的特化版，浏览器是浏览器里的壳。中间那条异步任务管道，是所有表面共享的运行时。Agent 不再绑定某个表面——可以聊天框启动，IDE 看到，浏览器接手。",
+      "measured_duration": 26.57
+    },
+    {
+      "id": "s06",
+      "name": "风险 · 越下越大",
+      "duration_hint": 22.0,
+      "text": "风险在哪？按调用层级往下排。最上是结构化 API——有 schema，错了马上报错。往下是 MCP——机器合约。再下是 WebMCP。再下是无障碍 DOM。再下是截图加视觉识别——模型只能猜。最下是 OS computer use——直接操作系统。越往下，越要靠猜，出错代价越大。记住：浏览器以下的世界，没有干净的边界。",
+      "measured_duration": 33.98
+    },
+    {
+      "id": "s07",
+      "name": "环境 · 决定能力边界",
+      "duration_hint": 23.0,
+      "text": "能力边界由什么决定？环境。三档：Electron 给本地文件系统、剪贴板、通知——什么都能干也什么都能搞坏。Tauri 是 Webview 加 Rust，更轻更快。Sandbox 是浏览器加 WASM，安全但受限。差别多大？长任务里，1% 的环境差异会被放大成常态。两条原则：减少隐式依赖，减少隐式权限——决定 Agent 在每个环境里的能力上限。",
+      "measured_duration": 35.45
+    },
+    {
+      "id": "s08",
+      "name": "语言 · 上快下稳",
+      "duration_hint": 26.0,
+      "text": "语言怎么选？看层。TypeScript 写产品逻辑——迭代最快，错了能回滚。Python 写 AI 应用——门槛最低，错也能回滚。Rust 写基础设施——性能最稳，错了难回滚所以必须稳。Zig 和 C++ 写操作系统级内存控制——错了就是灾难。这不是品味问题，是责任分布。上层错可回滚，底层错就是事故。",
+      "measured_duration": 30.07
+    },
+    {
+      "id": "s09",
+      "name": "操作 · Skills 闭环",
+      "duration_hint": 24.0,
+      "text": "通用知识怎么变可操作？答案是 Skill——但 Skill 不是一段 prompt，是五件事：操作步骤、操作规则、可用工具、自检员、失败恢复。这五件闭合，Skill 才可托付。模型吸收通用技巧，组织保留责任——价值不在知识本身，在知识怎么变成步骤、被规则约束、被自检员检查、失败后恢复。这一圈不闭合，再聪明的模型也只是在猜。",
+      "measured_duration": 31.92
+    },
+    {
+      "id": "s10",
+      "name": "未来 · 标准化重心",
+      "duration_hint": 25.0,
+      "text": "下一个战场在哪？标准化。看左列：Agent 可读表面、持久化身份、人机接管、注意力协议、流式计算——五件，全是模型要读的世界。看右列：可编程语义 MCP、WebMCP、环境快照、动作凭证、模型权重摘要——也是五件。每件都缺一个共同标准。未来十年是标准之战——谁定义协议，谁就定义生态。",
+      "measured_duration": 31.1
+    },
+    {
+      "id": "s11",
+      "name": "转变 · 工程师的工作",
+      "duration_hint": 19.0,
+      "text": "工程师要变什么？从写代码的人，变成为结果负责的人。先把三件事写清楚：不可重试的副作用、审批锁定流程、崩溃后的兜底和补偿。这三件不写清楚，再多工具也是裸奔。你不再是写代码的人——你是为结果负责的人：能识错、能回收、能解释、能修复。这才是工程师在 2026 的位置。",
+      "measured_duration": 29.54
+    },
+    {
+      "id": "s12",
+      "name": "闭环 · 才可托付",
+      "duration_hint": 24.0,
+      "text": "最后一句话：能闭环，才可托付。四个最有名的 Agent 框架——OpenAI Operator、Anthropic Computer Use、CrewAI、Devin——公开记录的失败模式有十二类：错位目标、循环死锁、幻觉工具调用、跨会话状态污染、隐式副作用、误删文件、不可恢复操作、超长上下文漂移、对抗输入、过时知识、奖励黑客、合规盲区。要可托付，得先能闭环——这才是零信任的真正起点。",
+      "measured_duration": 35.78
+    }
+  ]
+}
